@@ -5,6 +5,7 @@
 #include "MassCharacterTrajectoryFragments.h"
 #include "MassEntityTraitBase.h"
 #include "MassProcessor.h"
+#include "MassEntityQuery.h"
 #include "RammsCrowdTrajectoryTrait.generated.h"
 
 /** The spring state behind a crowd agent's predicted trajectory (see URammsCrowdTrajectoryTrait). */
