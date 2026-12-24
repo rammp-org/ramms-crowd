@@ -5,6 +5,7 @@
 #include "CoreMinimal.h"
 #include "MassProcessor.h"
 #include "ZoneGraphTypes.h"
+#include "MassEntityQuery.h"
 #include "RammsCrossingGateProcessor.generated.h"
 
 struct FRammsCrossingWaitFragment;

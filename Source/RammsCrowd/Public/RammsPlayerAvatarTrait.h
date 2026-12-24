@@ -12,6 +12,7 @@
 #include "MassEntityTraitBase.h"
 #include "MassEntityTypes.h"
 #include "MassTranslator.h"
+#include "MassEntityQuery.h"
 #include "RammsPlayerAvatarTrait.generated.h"
 
 /** Tags entities that mirror an actor (the player robot) into Mass via URammsPlayerAvatarTranslator. */
